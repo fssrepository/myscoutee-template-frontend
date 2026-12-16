@@ -3,11 +3,11 @@ import type { UserRecord } from '../../entity/accounts/user.entity';
 export class LocalUsersMapper {
  static toDto(record: UserRecord): UserDto {
   const { devices, integrationTokens: _tokens, integrationAccess: _access, ...profile } = record;
-  return structuredClone({ ...profile, notificationDevices: (devices ?? []).map(device => ({ deviceId: device.deviceId, notificationsEnabled: device.notificationsEnabled === true })) });
+  return structuredClone({ ...profile, interfaceMode: profile.interfaceMode ?? 'lite', notificationDevices: (devices ?? []).map(device => ({ deviceId: device.deviceId, notificationsEnabled: device.notificationsEnabled === true })) });
  }
  static toRecord(user: UserDto): UserRecord {
   const { notificationDevices: _devices, ...profile } = structuredClone(user);
-  return { ...profile, images: (profile.images ?? []).map(image => image.trim()).filter(Boolean) };
+  return { ...profile, interfaceMode: profile.interfaceMode ?? 'lite', images: (profile.images ?? []).map(image => image.trim()).filter(Boolean) };
  }
   static toDtoList(records: readonly UserRecord[]): UserDto[] {
     return records.map(record => this.toDto(record));

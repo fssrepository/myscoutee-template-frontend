@@ -8,6 +8,7 @@ keep the original application's behavior.
 | Explore | Link |
 | --- | --- |
 | Live demo | [Open the browser-local demo](https://fssrepository.github.io/myscoutee-template-frontend/) |
+| Production web image | [`ghcr.io/fssrepository/myscoutee-template-nginx:1.5.1-prod`](https://github.com/users/fssrepository/packages/container/myscoutee-template-nginx) |
 | Full project and backend | [MyScoutee Template](https://github.com/fssrepository/myscoutee-template) |
 | Developer and operator guide | [PDF](https://github.com/fssrepository/myscoutee-template/blob/master/guides/manuals/MyScoutee_Template_Getting_Started_EN.pdf) |
 | Shared UI library | [MyScoutee Components](https://github.com/fssrepository/myscoutee-components) |

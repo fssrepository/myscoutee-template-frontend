@@ -25,6 +25,12 @@ describe('minimal local profile persistence', () => {
 
   afterEach(() => { vi.restoreAllMocks(); TestBed.resetTestingModule(); });
 
+  it('defaults legacy profiles to Lite and preserves an explicit mode', () => {
+    const record = { ...new UserDto(), id: 'legacy' };
+    expect(LocalUsersMapper.toDto(record).interfaceMode).toBe('lite');
+    expect(LocalUsersMapper.toRecord({ ...record, interfaceMode: 'advanced' }).interfaceMode).toBe('advanced');
+  });
+
   it('retains the stored partition when another save omits it', () => {
     const saved = repository.upsertUser({ ...new UserDto(), id: 'new-local-account', partitionKey: 'country:gb',
       locationCoordinates: { latitude: 51.5074, longitude: -0.1278 } });

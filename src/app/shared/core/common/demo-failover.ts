@@ -49,25 +49,29 @@ async function backendReachable(verifyFrontend = false): Promise<boolean | null>
     const url = new URL(`${API_BASE.replace(/\/$/, '')}/runtime-status`, document.baseURI);
     response = await fetch(url, { cache: 'no-store', signal: AbortSignal.timeout(1000) });
   } catch {
-    reportFrontendAvailability(false);
-    if (!statusEvents) reportBackendReadiness(false);
+    if (!statusEvents) {
+      reportFrontendAvailability(false);
+      reportBackendReadiness(false);
+    }
     return false;
   }
   // A responding frontend can still report an unavailable API server.
   reportFrontendAvailability(true);
-  if (verifyFrontend && statusEvents) return streamReady;
+  if (verifyFrontend && statusEvents && streamReady !== null) return streamReady;
   try {
     const status = response.ok ? await response.json() : null;
     const serverTime = Date.parse(response.headers.get('Date') ?? '');
     const reachable = readyStatus(status, Number.isFinite(serverTime) ? serverTime : Date.now());
-    reportBackendReadiness(reachable);
+    if (reachable !== null) reportBackendReadiness(reachable);
     return reachable;
-  } catch { reportBackendReadiness(false); return false; }
+  } catch { return null; }
 }
 
-function readyStatus(status: { ready?: unknown; checkedAt?: unknown } | null, now: number): boolean {
+function readyStatus(status: { ready?: unknown; known?: unknown; checkedAt?: unknown } | null, now: number): boolean | null {
+  if (!status || typeof status.ready !== 'boolean' || status.known === false) return null;
   const age = now / 1000 - Number(status?.checkedAt);
-  return status?.ready === true && Number.isFinite(age) && age >= -5 && age <= 10;
+  if (!Number.isFinite(age) || age < -5 || age > 10) return null;
+  return status.ready;
 }
 
 function initialBackendReady(): boolean {
@@ -77,7 +81,7 @@ function initialBackendReady(): boolean {
   try {
     const snapshot = JSON.parse(document.getElementById('myscoutee-runtime-status')?.textContent ?? 'null');
     reportFrontendAvailability(navigator.onLine !== false && snapshot !== null);
-    ready = navigator.onLine !== false && readyStatus(snapshot, Date.now());
+    ready = navigator.onLine !== false && readyStatus(snapshot, Date.now()) === true;
   } catch { reportFrontendAvailability(false); }
   reportBackendReadiness(ready);
   return ready;
@@ -231,7 +235,9 @@ export function startDemoFailover(): void {
     const setReady = (ready: boolean | null): void => {
       const changed = streamReady !== ready;
       streamReady = ready;
-      reportBackendReadiness(ready === true);
+      // Unknown means a status refresh is in flight or stale; retain the last
+      // confirmed state until a response actually reports ready or not ready.
+      if (ready !== null) reportBackendReadiness(ready);
       // Stream reconnects are not evidence that the backend went down.
       if (changed && ready !== null) void checkDemoFailover();
     };

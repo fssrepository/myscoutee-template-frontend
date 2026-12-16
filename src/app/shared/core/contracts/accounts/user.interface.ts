@@ -105,7 +105,10 @@ export interface UserSubmitActionResponseDto {
   message?: string|null;
 }
 
+export type InterfaceMode = 'lite' | 'advanced';
+
 export class UserDto {
+  interfaceMode?: InterfaceMode;
   workspaceGroupId?: string | null;
   id='';
 

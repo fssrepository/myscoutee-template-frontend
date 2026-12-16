@@ -1,4 +1,5 @@
 import { TestBed } from '@angular/core/testing';
+import { resolveRouteConfigEntry } from '../../shared/core/base/config';
 import { environment } from '../../../environments/environment';
 import { MemberPageComponent } from './member-page.component';
 import { UsersService, USER_LOGOUT_CONTEXT_KEY } from '../../shared/core/base/services/accounts/users.service';
@@ -11,11 +12,14 @@ import { AppRuntimeStore } from '../../shared/ui/context/stores/app/app-runtime.
 
 describe('logout confirmation uses the native user action before clearing the session', () => {
   const originalMode = environment.activitiesDataSource;
+  const profileRoute = resolveRouteConfigEntry('/auth/me')!;
+  const originalDelay = profileRoute.demoDelayMs;
   let component: any;
   let httpLogout: ReturnType<typeof vi.fn>;
   let users: UsersService;
   beforeEach(() => {
     vi.useFakeTimers();
+    profileRoute.demoDelayMs = 1500;
     environment.activitiesDataSource = 'local';
     httpLogout = vi.fn().mockResolvedValue({ submitted: true, message: null });
     TestBed.configureTestingModule({ providers: [
@@ -34,7 +38,12 @@ describe('logout confirmation uses the native user action before clearing the se
       router: { navigateByUrl: vi.fn().mockResolvedValue(true) }
     });
   });
-  afterEach(() => { environment.activitiesDataSource = originalMode; TestBed.resetTestingModule(); vi.useRealTimers(); });
+  afterEach(() => {
+    profileRoute.demoDelayMs = originalDelay;
+    environment.activitiesDataSource = originalMode;
+    TestBed.resetTestingModule();
+    vi.useRealTimers();
+  });
 
   it.each(['member', 'admin', 'operator'])('keeps the %s confirmation pending for the configured 1500 ms local action', async role => {
     component.role = role;

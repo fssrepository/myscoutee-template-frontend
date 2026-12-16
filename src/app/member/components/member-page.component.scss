@@ -1,3 +1,4 @@
+@use '@fssrepository/myscoutee-components/styles' as ui;
 @use '../../shared/ui/components/side-menu/navigator-avatar';
 @use '../../home/shared/home-page-frame' as home-frame;
 
@@ -111,7 +112,8 @@
 }
 
 .user-menu-panel.open {
-  transform: translateX(0);
+  // Fixed submenus must use the viewport once the drawer has opened.
+  transform: none;
 }
 
 .navigator-menu-header {
@@ -157,28 +159,7 @@
   min-width: 0;
 }
 
-
-
-.user-menu-close-btn {
-  width: 32px;
-  height: 32px;
-  border: 0;
-  border-radius: 50%;
-  background: rgba(255, 255, 255, 0.72);
-  color: rgba(31, 58, 90, 0.86);
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  cursor: pointer;
-  transition: transform 0.16s ease, background-color 0.16s ease, color 0.16s ease;
-}
-
-.user-menu-close-btn .mat-icon {
-  width: 18px;
-  height: 18px;
-  font-size: 18px;
-  line-height: 18px;
-}
+@include ui.popup-close-button('.user-menu-close-btn');
 
 .user-menu-content {
   flex: 1;
@@ -187,24 +168,6 @@
   flex-direction: column;
   gap: 1rem;
   padding: 0.86rem;
-}
-
-
-
-:where(.user-menu-close-btn):focus-visible {
-  outline: 2px solid rgba(66, 110, 182, 0.44);
-  outline-offset: 2px;
-}
-
-@media (hover: hover) and (pointer: fine) {
-  .user-menu-close-btn:hover {
-    transform: translateY(-1px) scale(1.01);
-    background: rgba(255, 255, 255, 0.92);
-  }
-
-  .user-menu-close-btn:active {
-    transform: scale(0.98);
-  }
 }
 
 @media (max-width: 900px) {

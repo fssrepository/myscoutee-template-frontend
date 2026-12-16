@@ -2,6 +2,7 @@ import { TestBed } from '@angular/core/testing';
 import { signal } from '@angular/core';
 import { Router } from '@angular/router';
 import { Subject } from 'rxjs';
+import { resolveRouteConfigEntry } from '../../shared/core/base/config';
 import { environment } from '../../../environments/environment';
 import { routes } from '../../app.routes';
 import { EntryPageComponent } from '../../entry/components/entry-page.component';
@@ -21,10 +22,18 @@ import { DemoBootstrapSelectorStore } from '../../shared/ui/context/stores/app/d
 
 describe('shared local workspace entry sequence', () => {
  const originalMode = environment.activitiesDataSource;
- afterEach(() => { environment.activitiesDataSource = originalMode; TestBed.resetTestingModule(); vi.useRealTimers(); });
+ const profileRoute = resolveRouteConfigEntry('/auth/me')!;
+ const originalDelay = profileRoute.demoDelayMs;
+ afterEach(() => {
+  profileRoute.demoDelayMs = originalDelay;
+  environment.activitiesDataSource = originalMode;
+  TestBed.resetTestingModule();
+  vi.useRealTimers();
+ });
 
  it.each(['member', 'admin', 'operator'] as const)('closes the %s selector on route activation while the destination keeps the configured avatar load pending', async role => {
   vi.useFakeTimers();
+  profileRoute.demoDelayMs = 1500;
   environment.activitiesDataSource = 'local';
   const user = { ...new UserDto(), id: role, name: role, profileStatus: 'public', admin: role === 'admin', operator: role === 'operator' };
   const session = { kind: 'demo', userId: role };
