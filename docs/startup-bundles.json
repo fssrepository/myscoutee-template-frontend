@@ -1,306 +1,306 @@
 {
   "version": 1,
-  "main": "main-b02efe0d.js",
+  "main": "main-28d9d03e.js",
   "startup": [
-    "main-b02efe0d.js",
-    "chunk-3b1130b5.js"
+    "main-28d9d03e.js",
+    "chunk-83a72a93.js"
   ],
   "files": [
     {
-      "name": "main-b02efe0d.js",
-      "sha256": "ff61c4ee2316c481f1b30522aca328939358d1adffc6a5f7b69ba5868a826646"
+      "name": "main-28d9d03e.js",
+      "sha256": "a95a11dcbddefa3ae48c8f05e61d8ae0eb3e90adfdcc109997320886e5a94ed4"
     },
     {
-      "name": "chunk-3b1130b5.js",
-      "sha256": "d03bcf7bbb0def309095feee77f2ff7f0578c3a07f0d260745e788d478d71fb3"
+      "name": "chunk-83a72a93.js",
+      "sha256": "0c7c3c4ef066d7fea0c6c4acd750bd5ee6bb15e4a833a5480060862764a26d6e"
     },
     {
-      "name": "chunk-2df57ae4.js",
-      "sha256": "5406aacb8d1137408025ec724f2e0682674dd2dda1780ff935b9a7bb6fe5a8cf"
+      "name": "chunk-caff83e6.js",
+      "sha256": "175bcb985d6585344097126a52edaf8a5e398a529343fbfa5e91f463d5adfb9d"
     },
     {
-      "name": "chunk-75ab2602.js",
-      "sha256": "c10b61d620567168b71c2c36c6c3d3472a7b0dd474662ba0354ca182c62ba366"
+      "name": "chunk-21cb01a3.js",
+      "sha256": "5b9140c3eb52f257437cdde87f42d09e7aca39db7d7bad9ae4ea5bc9ab7b6201"
     },
     {
-      "name": "chunk-961d738c.js",
-      "sha256": "c9ba57d0309432a2bac245b2698907b284fe8735da71b2d4faa732c00f664adb"
+      "name": "chunk-b2a71967.js",
+      "sha256": "af9fd5d71090dfd652285cb1e95b28931c9a98c6086a27c51c711bc7bdc9bc3f"
     },
     {
       "name": "chunk-68c0c984.js",
       "sha256": "45536f0b4f873e3bfc5be279bf950ffd222d45e25cfa3f641d679eb975b5886b"
     },
     {
-      "name": "chunk-ccc5c6f8.js",
-      "sha256": "6287803d1ca3f4a975bbd7e3fad168a6694e595d0a20077674057d0a49e6fc50"
+      "name": "chunk-099020a2.js",
+      "sha256": "3b6dfdd49863879d0851b35edf97b0aedc9d94df3cc3335d081497914a5446a7"
     },
     {
-      "name": "chunk-8580989b.js",
-      "sha256": "b7d3950ca9f6ff9b6d6fb79ce41e3c7abbde65da26234b17a80f4eee89b3fd12"
+      "name": "chunk-5314198f.js",
+      "sha256": "ea6f91da68c17b2708fd673c592f2b8b11909e40d5d09b4915c5d9fc98ecc742"
     },
     {
-      "name": "chunk-cb7c8879.js",
-      "sha256": "4e2465836f34735410367e17fbc1222aa5b444f10c7cfece28c7f5ac344a8ee6"
+      "name": "chunk-9e86a702.js",
+      "sha256": "4925ee13cb2981c9e321dfcb730b644a13e0880aaee74bcf4a99744ca2a3b91a"
     },
     {
-      "name": "chunk-de1b1f9d.js",
-      "sha256": "8f873d6b0f1bef98bb1c1fe70f2a965e6676a244badf3b35258786b5c5f69a20"
+      "name": "chunk-425be2f4.js",
+      "sha256": "02c4d3a8df8f2066f738b39adc6f000da311625d5e907a49e4d4e4f7ee14b8bd"
     },
     {
-      "name": "chunk-92d8f798.js",
-      "sha256": "1c39af7111f6eb1947aebc8116ffcbf7b4d76f61c44267038aaa78941d69ab98"
+      "name": "chunk-24811231.js",
+      "sha256": "cf0e73007c87d71e890a2c4f4d52f0d4a0c805df2089d77ddcd908f399a368ae"
     },
     {
-      "name": "chunk-f56982fd.js",
-      "sha256": "e3492f2a1ae0dd6e5a58e53aa2e34f84b40cb31e0a7a824f4238982e4060c9f4"
+      "name": "chunk-80b31887.js",
+      "sha256": "dd45e75b0107b9ad0f2b8cdf53080a3bdd07f840b89e62f9ea1ffaab5c9ef310"
     },
     {
-      "name": "chunk-45f8f75f.js",
-      "sha256": "38b864d69f4b9b327cd0d3e21609c3aaa531b62729ee79b95a9918ccedfd997d"
+      "name": "chunk-88090833.js",
+      "sha256": "cf6e2ec858873d79bb4420f27b6f0a4a8cc96f31e2021289776b447a08a0ee83"
     },
     {
-      "name": "chunk-b1b85122.js",
-      "sha256": "7177c8107c319afc9a1520a13cb35eee14bf606c76e94ba1e09618ecfee1cc8e"
+      "name": "chunk-61d1af43.js",
+      "sha256": "1ca4de746d627d31d0db583fbd7722d10ec729025eda631d52522f2930967bb5"
     },
     {
-      "name": "chunk-c84c2154.js",
-      "sha256": "d755b47a1fb1f8b476e2ebe86cf7e3b457585719c7b86a70ec64deba9d1f5381"
+      "name": "chunk-e4d62f19.js",
+      "sha256": "56f2b05b2f503b3f5cb1f15d686c483739ff145188a5ec697c20946b16e8457c"
     },
     {
-      "name": "chunk-9dd1153c.js",
-      "sha256": "80375a464dc5e21b7484f8609a276c500c8c1a87c571bbbc495d0243dfb6c85a"
+      "name": "chunk-1ce9ac25.js",
+      "sha256": "f54f9f1d063756933b26ecc79f0af8066c630af6db6c28570602f3ef03898de3"
     },
     {
-      "name": "chunk-330ce332.js",
-      "sha256": "4be974efb5f024cf5b17df93f89a1cc184899c80d837ac877ef70e487bbf19d9"
+      "name": "chunk-4fd74097.js",
+      "sha256": "166fcfd6bf64fcea5c3b8cff46d31cf5e03ecaeabedf0a1e82f62d6351ee4272"
     },
     {
-      "name": "chunk-ba1e97dd.js",
-      "sha256": "eb1c11690753c519ecff5206bd5d668e34ff2a14c38a261cae5df9a1c8697765"
+      "name": "chunk-74adb14f.js",
+      "sha256": "50b75131c108dcda4565cfa9cec44ef346d62deb0c924f14aacbaf542df2a8c7"
     },
     {
       "name": "chunk-83edf34a.js",
       "sha256": "caaf2ef2292e41371ffe2a02036cedcae94d210a80f2b5740887631602e9e90a"
     },
     {
-      "name": "chunk-e03a6a22.js",
-      "sha256": "bfe76a8d11ec8b81e98682953663b0ee95fe1d88ae8928ac13d1b1ab0f3619bb"
+      "name": "chunk-bc04bdc3.js",
+      "sha256": "435c641cc3cf46674043373c6006bbef2c728d42f73f27a5cf73c7aff5c1d69f"
     },
     {
-      "name": "chunk-df20fbf2.js",
-      "sha256": "637a610fd5ad57736d1999864b58ef5cbaade9b915fa04460b726ffff7385bd9"
+      "name": "chunk-24ca05e5.js",
+      "sha256": "77603203597b0be3e6672cac8d943cf55fa68210d2d6e74e1ffa74e9e37713ff"
     },
     {
-      "name": "chunk-f5f30f46.js",
-      "sha256": "0de20fc20ace9d1fc5a4b776d7d30d02cccc5647858e0a68b022a8d905971528"
+      "name": "chunk-15349774.js",
+      "sha256": "a8192c6b10a985df9fa675286e03f723493a237e503d820d5bdf362fdab5776a"
     }
   ],
   "loads": {
     "src/main.ts": [
-      "main-b02efe0d.js"
-    ],
-    "src/app/shared/core/http/services/accounts/users.service.ts": [
-      "chunk-f5f30f46.js",
-      "main-b02efe0d.js",
-      "chunk-3b1130b5.js"
-    ],
-    "src/app/shared/ui/components/profile-editor-host/profile-editor-host.component.ts": [
-      "chunk-cb7c8879.js",
-      "main-b02efe0d.js",
-      "chunk-3b1130b5.js"
-    ],
-    "node_modules/@fssrepository/myscoutee-components/fesm2022/components-core.mjs": [
-      "chunk-3b1130b5.js",
-      "main-b02efe0d.js"
-    ],
-    "src/app/app.ts": [
-      "chunk-3b1130b5.js",
-      "main-b02efe0d.js"
-    ],
-    "node_modules/firebase/messaging/dist/esm/index.esm.js": [
-      "chunk-75ab2602.js",
-      "main-b02efe0d.js",
-      "chunk-3b1130b5.js"
-    ],
-    "src/app/operator/components/operator-configuration-popup/operator-configuration-popup.component.ts": [
-      "chunk-330ce332.js",
-      "main-b02efe0d.js",
-      "chunk-3b1130b5.js",
-      "chunk-8580989b.js",
-      "chunk-cb7c8879.js",
-      "chunk-92d8f798.js"
-    ],
-    "src/app/shared/core/base/http-entry-adapters.ts": [
-      "chunk-df20fbf2.js",
-      "main-b02efe0d.js",
-      "chunk-3b1130b5.js"
-    ],
-    "src/app/shared/core/base/adapter-loaders.ts": [
-      "chunk-3b1130b5.js",
-      "main-b02efe0d.js"
-    ],
-    "src/app/profile/components/profile-editor/profile-editor.component.ts": [
-      "chunk-45f8f75f.js",
-      "main-b02efe0d.js",
-      "chunk-3b1130b5.js",
-      "chunk-8580989b.js",
-      "chunk-cb7c8879.js",
-      "chunk-92d8f798.js"
+      "main-28d9d03e.js"
     ],
     "src/app/shared/core/local/source/services/accounts/users.service.ts": [
-      "chunk-3b1130b5.js",
-      "main-b02efe0d.js"
-    ],
-    "node_modules/@fssrepository/myscoutee-components/fesm2022/components-date.mjs": [
-      "chunk-8580989b.js",
-      "main-b02efe0d.js",
-      "chunk-3b1130b5.js",
-      "chunk-cb7c8879.js"
-    ],
-    "src/app/member/components/member-page.component.ts": [
-      "chunk-92d8f798.js",
-      "main-b02efe0d.js",
-      "chunk-3b1130b5.js",
-      "chunk-8580989b.js",
-      "chunk-cb7c8879.js"
-    ],
-    "src/app/shared/core/base/local-adapters.ts": [
-      "chunk-3b1130b5.js",
-      "main-b02efe0d.js"
+      "chunk-83a72a93.js",
+      "main-28d9d03e.js"
     ],
     "src/app/entry/components/entry-page.component.ts": [
-      "chunk-3b1130b5.js",
-      "main-b02efe0d.js"
+      "chunk-83a72a93.js",
+      "main-28d9d03e.js"
     ],
-    "src/app/profile/components/settings-popups/settings-popups.component.ts": [
-      "chunk-c84c2154.js",
-      "main-b02efe0d.js",
-      "chunk-3b1130b5.js",
-      "chunk-cb7c8879.js",
-      "chunk-92d8f798.js",
-      "chunk-8580989b.js"
+    "src/app/shared/ui/components/profile-editor-host/profile-editor-host.component.ts": [
+      "chunk-9e86a702.js",
+      "main-28d9d03e.js",
+      "chunk-83a72a93.js"
+    ],
+    "src/app/profile/components/profile-editor/profile-editor.component.ts": [
+      "chunk-88090833.js",
+      "main-28d9d03e.js",
+      "chunk-83a72a93.js",
+      "chunk-5314198f.js",
+      "chunk-9e86a702.js",
+      "chunk-24811231.js"
+    ],
+    "src/app/shared/core/base/local-adapters.ts": [
+      "chunk-83a72a93.js",
+      "main-28d9d03e.js"
+    ],
+    "src/app/profile/components/integration-settings-popup/mcp-authorization.component.ts": [
+      "chunk-80b31887.js",
+      "main-28d9d03e.js",
+      "chunk-83a72a93.js",
+      "chunk-24811231.js",
+      "chunk-5314198f.js",
+      "chunk-9e86a702.js"
+    ],
+    "src/app/shared/core/base/services/accounts/firebase-auth.service.ts": [
+      "chunk-21cb01a3.js",
+      "main-28d9d03e.js",
+      "chunk-83a72a93.js"
+    ],
+    "src/app/shared/ui/context/stores/profile/profile-editor.store.ts": [
+      "chunk-9e86a702.js",
+      "main-28d9d03e.js",
+      "chunk-83a72a93.js"
+    ],
+    "node_modules/@fssrepository/myscoutee-components/fesm2022/components-core.mjs": [
+      "chunk-83a72a93.js",
+      "main-28d9d03e.js"
+    ],
+    "src/app/entry/components/entry-firebase-auth-popup/entry-firebase-auth-popup.component.ts": [
+      "chunk-9e86a702.js",
+      "main-28d9d03e.js",
+      "chunk-83a72a93.js"
+    ],
+    "src/app/shared/ui/components/notification-center-popup/notification-center-popup.component.ts": [
+      "chunk-1ce9ac25.js",
+      "main-28d9d03e.js",
+      "chunk-83a72a93.js",
+      "chunk-5314198f.js",
+      "chunk-9e86a702.js",
+      "chunk-24811231.js"
+    ],
+    "src/app/operator/components/operator-configuration-popup/operator-configuration-popup.component.ts": [
+      "chunk-4fd74097.js",
+      "main-28d9d03e.js",
+      "chunk-83a72a93.js",
+      "chunk-5314198f.js",
+      "chunk-9e86a702.js",
+      "chunk-24811231.js"
+    ],
+    "src/app/shared/core/common/app.db.ts": [
+      "chunk-83a72a93.js",
+      "main-28d9d03e.js"
     ],
     "src/app/app.config.ts": [
-      "chunk-3b1130b5.js",
-      "main-b02efe0d.js"
+      "chunk-83a72a93.js",
+      "main-28d9d03e.js"
     ],
-    "src/app/shared/core/base/services/accounts/users.service.ts": [
-      "chunk-cb7c8879.js",
-      "main-b02efe0d.js",
-      "chunk-3b1130b5.js"
+    "node_modules/@fssrepository/myscoutee-components/fesm2022/components-core-route-input-popup.component-uKFOOFw7.mjs": [
+      "chunk-5314198f.js",
+      "main-28d9d03e.js",
+      "chunk-83a72a93.js",
+      "chunk-9e86a702.js"
+    ],
+    "src/app/shared/ui/components/app-setup-popup/app-setup-popup.component.ts": [
+      "chunk-9e86a702.js",
+      "main-28d9d03e.js",
+      "chunk-83a72a93.js"
+    ],
+    "src/app/shared/core/local/seed/services/platform/demo-bootstrap.service.ts": [
+      "chunk-caff83e6.js",
+      "main-28d9d03e.js",
+      "chunk-83a72a93.js",
+      "chunk-83edf34a.js",
+      "chunk-bc04bdc3.js"
+    ],
+    "src/app/shared/core/http/services/accounts/session-registry.service.ts": [
+      "chunk-b2a71967.js",
+      "main-28d9d03e.js"
+    ],
+    "node_modules/@fssrepository/myscoutee-components/fesm2022/components-date.mjs": [
+      "chunk-5314198f.js",
+      "main-28d9d03e.js",
+      "chunk-83a72a93.js",
+      "chunk-9e86a702.js"
+    ],
+    "node_modules/@fssrepository/myscoutee-components/fesm2022/components-core-explanation-dialog.component-BiDjPEWQ.mjs": [
+      "chunk-9e86a702.js",
+      "main-28d9d03e.js",
+      "chunk-83a72a93.js"
+    ],
+    "src/app/shared/core/local/seed/services/platform/static-content.service.ts": [
+      "chunk-bc04bdc3.js",
+      "main-28d9d03e.js",
+      "chunk-83a72a93.js"
+    ],
+    "src/app/shared/ui/components/document-viewer/index.ts": [
+      "chunk-9e86a702.js",
+      "main-28d9d03e.js",
+      "chunk-83a72a93.js"
     ],
     "node_modules/@wireapp/core-crypto/dist/browser/corecrypto.js": [
-      "chunk-b1b85122.js",
-      "main-b02efe0d.js"
+      "chunk-61d1af43.js",
+      "main-28d9d03e.js"
+    ],
+    "src/app/shared/core/base/adapter-loaders.ts": [
+      "chunk-83a72a93.js",
+      "main-28d9d03e.js"
     ],
     "src/app/shared/core/local/seed/data/deployment-configuration.json": [
       "chunk-68c0c984.js"
     ],
-    "src/app/shared/ui/components/notification-center-popup/notification-center-popup.component.ts": [
-      "chunk-9dd1153c.js",
-      "main-b02efe0d.js",
-      "chunk-3b1130b5.js",
-      "chunk-8580989b.js",
-      "chunk-cb7c8879.js",
-      "chunk-92d8f798.js"
+    "node_modules/@fssrepository/myscoutee-components/fesm2022/components-core-tour-dialog.component-tLZuyw8v.mjs": [
+      "chunk-425be2f4.js",
+      "main-28d9d03e.js",
+      "chunk-83a72a93.js"
     ],
-    "node_modules/@fssrepository/myscoutee-components/fesm2022/components-core-explanation-dialog.component-BiDjPEWQ.mjs": [
-      "chunk-cb7c8879.js",
-      "main-b02efe0d.js",
-      "chunk-3b1130b5.js"
+    "src/app/member/components/member-page.component.ts": [
+      "chunk-24811231.js",
+      "main-28d9d03e.js",
+      "chunk-83a72a93.js",
+      "chunk-5314198f.js",
+      "chunk-9e86a702.js"
     ],
-    "src/app/shared/ui/context/stores/profile/profile-editor.store.ts": [
-      "chunk-cb7c8879.js",
-      "main-b02efe0d.js",
-      "chunk-3b1130b5.js"
-    ],
-    "src/app/shared/core/http/services/accounts/session-registry.service.ts": [
-      "chunk-961d738c.js",
-      "main-b02efe0d.js"
-    ],
-    "src/app/operator/components/operator-update-popup/operator-update-popup.component.ts": [
-      "chunk-ba1e97dd.js",
-      "main-b02efe0d.js",
-      "chunk-3b1130b5.js",
-      "chunk-92d8f798.js",
-      "chunk-8580989b.js",
-      "chunk-cb7c8879.js"
-    ],
-    "src/app/shared/core/base/http-adapters.ts": [
-      "chunk-ccc5c6f8.js",
-      "main-b02efe0d.js",
-      "chunk-3b1130b5.js",
-      "chunk-df20fbf2.js",
-      "chunk-f5f30f46.js"
-    ],
-    "src/app/shared/core/base/services/accounts/firebase-auth.service.ts": [
-      "chunk-75ab2602.js",
-      "main-b02efe0d.js",
-      "chunk-3b1130b5.js"
-    ],
-    "src/app/shared/ui/components/document-viewer/document-viewer.component.ts": [
-      "chunk-cb7c8879.js",
-      "main-b02efe0d.js",
-      "chunk-3b1130b5.js"
-    ],
-    "node_modules/@fssrepository/myscoutee-components/fesm2022/components-core-route-input-popup.component-uKFOOFw7.mjs": [
-      "chunk-8580989b.js",
-      "main-b02efe0d.js",
-      "chunk-3b1130b5.js",
-      "chunk-cb7c8879.js"
-    ],
-    "src/app/shared/core/common/app.db.ts": [
-      "chunk-3b1130b5.js",
-      "main-b02efe0d.js"
-    ],
-    "src/app/shared/ui/components/app-setup-popup/app-setup-popup.component.ts": [
-      "chunk-cb7c8879.js",
-      "main-b02efe0d.js",
-      "chunk-3b1130b5.js"
+    "node_modules/firebase/messaging/dist/esm/index.esm.js": [
+      "chunk-21cb01a3.js",
+      "main-28d9d03e.js",
+      "chunk-83a72a93.js"
     ],
     "src/app/shared/core/base/services/notifications/firebase-messaging.service.ts": [
-      "chunk-3b1130b5.js",
-      "main-b02efe0d.js"
+      "chunk-83a72a93.js",
+      "main-28d9d03e.js"
     ],
-    "src/app/shared/ui/components/document-viewer/index.ts": [
-      "chunk-cb7c8879.js",
-      "main-b02efe0d.js",
-      "chunk-3b1130b5.js"
+    "src/app/shared/core/base/services/accounts/users.service.ts": [
+      "chunk-9e86a702.js",
+      "main-28d9d03e.js",
+      "chunk-83a72a93.js"
     ],
-    "src/app/entry/components/entry-firebase-auth-popup/entry-firebase-auth-popup.component.ts": [
-      "chunk-cb7c8879.js",
-      "main-b02efe0d.js",
-      "chunk-3b1130b5.js"
+    "src/app/shared/core/base/http-entry-adapters.ts": [
+      "chunk-24ca05e5.js",
+      "main-28d9d03e.js",
+      "chunk-83a72a93.js"
     ],
-    "src/app/profile/components/integration-settings-popup/mcp-authorization.component.ts": [
-      "chunk-f56982fd.js",
-      "main-b02efe0d.js",
-      "chunk-3b1130b5.js",
-      "chunk-92d8f798.js",
-      "chunk-8580989b.js",
-      "chunk-cb7c8879.js"
+    "src/app/shared/ui/components/document-viewer/document-viewer.component.ts": [
+      "chunk-9e86a702.js",
+      "main-28d9d03e.js",
+      "chunk-83a72a93.js"
     ],
-    "src/app/shared/core/local/seed/services/platform/static-content.service.ts": [
-      "chunk-e03a6a22.js",
-      "main-b02efe0d.js",
-      "chunk-3b1130b5.js"
+    "src/app/app.ts": [
+      "chunk-83a72a93.js",
+      "main-28d9d03e.js"
+    ],
+    "src/app/shared/core/http/services/accounts/users.service.ts": [
+      "chunk-15349774.js",
+      "main-28d9d03e.js",
+      "chunk-83a72a93.js"
+    ],
+    "src/app/profile/components/settings-popups/settings-popups.component.ts": [
+      "chunk-e4d62f19.js",
+      "main-28d9d03e.js",
+      "chunk-83a72a93.js",
+      "chunk-9e86a702.js",
+      "chunk-24811231.js",
+      "chunk-5314198f.js"
+    ],
+    "src/app/operator/components/operator-update-popup/operator-update-popup.component.ts": [
+      "chunk-74adb14f.js",
+      "main-28d9d03e.js",
+      "chunk-83a72a93.js",
+      "chunk-24811231.js",
+      "chunk-5314198f.js",
+      "chunk-9e86a702.js"
     ],
     "src/app/shared/ui/components/demo-bootstrap-selector/demo-bootstrap-selector.component.ts": [
-      "chunk-cb7c8879.js",
-      "main-b02efe0d.js",
-      "chunk-3b1130b5.js"
+      "chunk-9e86a702.js",
+      "main-28d9d03e.js",
+      "chunk-83a72a93.js"
     ],
-    "node_modules/@fssrepository/myscoutee-components/fesm2022/components-core-tour-dialog.component-tLZuyw8v.mjs": [
-      "chunk-de1b1f9d.js",
-      "main-b02efe0d.js",
-      "chunk-3b1130b5.js"
-    ],
-    "src/app/shared/core/local/seed/services/platform/demo-bootstrap.service.ts": [
-      "chunk-2df57ae4.js",
-      "main-b02efe0d.js",
-      "chunk-3b1130b5.js",
-      "chunk-83edf34a.js",
-      "chunk-e03a6a22.js"
+    "src/app/shared/core/base/http-adapters.ts": [
+      "chunk-099020a2.js",
+      "main-28d9d03e.js",
+      "chunk-83a72a93.js",
+      "chunk-24ca05e5.js",
+      "chunk-15349774.js"
     ]
   }
 }
