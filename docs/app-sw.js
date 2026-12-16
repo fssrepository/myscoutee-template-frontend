@@ -1,6 +1,6 @@
 const CACHE_PREFIX = 'myscoutee-template-runtime';
-const CACHE_VERSION = "build-340fb4ee5e1e-20261216175406";
-const BUILD_ID = "340fb4ee5e1e-20261216175406";
+const CACHE_VERSION = "build-4665561fa5d5-20261216182202";
+const BUILD_ID = "4665561fa5d5-20261216182202";
 const APP_CACHE = `${CACHE_PREFIX}-app-${CACHE_VERSION}`;
 const API_CACHE = `${CACHE_PREFIX}-api-${CACHE_VERSION}`;
 const MEDIA_CACHE = `${CACHE_PREFIX}-media-${CACHE_VERSION}`;
@@ -22,9 +22,9 @@ const PRECACHE_CORE_URLS = [
   './assets/logo/heart.webp'
 ];
 const PRECACHE_BUILD_URLS = [
-  "./chunk-83a72a93.js",
-  "./main-28d9d03e.js",
-  "./styles-YIMD2Q3C.css"
+  "./chunk-24ee779f.js",
+  "./main-fe50c566.js",
+  "./styles-344IOCMN.css"
 ];
 const PRECACHE_URLS = [...PRECACHE_CORE_URLS, ...PRECACHE_BUILD_URLS];
 
