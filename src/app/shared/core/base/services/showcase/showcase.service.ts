@@ -13,9 +13,15 @@ export class ShowcaseService extends BaseRouteModeService {
   private readonly http = this.transportAdapters.reference(HTTP_ADAPTER.SHOWCASE);
   readonly loadPage: SmartListLoadPage<SampleCardDto> = query => defer(() => {
     const identity = this.sessionService.identity();
-    return from(this.resolveRouteService('/showcase/cards', this.local, this.http).queryPage(query.page, query.pageSize)).pipe(map(result => {
+    const day = !query.view || query.view === 'day';
+    // The day list requests 20 cards first, then 10 per page.
+    const start = Number(query.cursor ?? 0);
+    const page = day ? start / query.pageSize : query.page;
+    return from(this.resolveRouteService('/showcase/cards', this.local, this.http).queryPage(page, query.pageSize)).pipe(map(result => {
       if (identity !== this.sessionService.identity()) throw new Error('Session changed while loading cards.');
-      return result;
+      if (!day) return result;
+      const end = start + result.items.length;
+      return { ...result, nextCursor: result.items.length && end < result.total ? String(end) : null };
     }));
   });
 }
